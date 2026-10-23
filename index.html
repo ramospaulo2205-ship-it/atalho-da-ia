@@ -12,6 +12,20 @@
 <meta name="theme-color" content="#141413">
 <script>if('IntersectionObserver' in window&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('anima')</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23D97757'/%3E%3Cpath d='M9 23L23 9M14 9h9v9' stroke='%23141413' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<!-- Pixel do TikTok "O Atalho da IA" (DBDKT1JC77U9UBNVHTIG), script oficial devolvido pela API em 2026-10-23 -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++
+)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var i="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=i,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=i+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+  ttq.load('DBDKT1JC77U9UBNVHTIG');
+  ttq.page();
+}(window, document, 'ttq');
+// a compra (InitiateCheckout/CompletePayment) quem manda é a Cakto; aqui só a visita e o clique em comprar
+var produtoTT={contents:[{content_id:'qgr2vdz',content_type:'product',content_name:'O Atalho da IA'}],value:19.90,currency:'BRL'};
+ttq.track('ViewContent',produtoTT);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pay.cakto.com.br"]');if(a)ttq.track('ClickButton',produtoTT);});
+</script>
 <link rel="preload" href="fontes/pop800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>
