@@ -121,6 +121,12 @@ section{padding:80px 0}
 @keyframes seta-desenha{to{stroke-dashoffset:0}}
 @keyframes seta-base{to{transform:scale(1)}}
 
+/* vídeo de demonstração: só carrega quando a pessoa aperta o play */
+.demo{padding-top:0}
+.demo .wrap{display:grid;gap:28px;align-items:center}
+.demo p{margin-top:16px;max-width:38ch;font-size:1.1rem}
+.demo video{display:block;width:min(100%,320px);height:auto;aspect-ratio:9/16;justify-self:center;border:1px solid var(--linha);border-radius:22px;background:var(--pagina)}
+
 /* problema */
 .problem .wrap{display:grid;gap:28px}
 .problem p{font-size:1.18rem;max-width:46ch;color:var(--texto)}
@@ -253,6 +259,7 @@ footer p+p{margin-top:8px}
   .motion .wrap{grid-template-columns:1.1fr .9fr;gap:56px}
   .motion svg{order:2;width:100%;max-width:400px}
   .problem .wrap{grid-template-columns:1fr 1fr;align-items:end;gap:56px}
+  .demo .wrap{grid-template-columns:1.1fr .9fr;gap:56px}
   .rctrf{grid-template-columns:repeat(5,1fr)}
   .rctrf li{flex-direction:column}
   .compare{grid-template-columns:.8fr 1.2fr;align-items:stretch}
@@ -329,6 +336,19 @@ footer p+p{margin-top:8px}
     <div class="wrap">
       <h2 class="reveal">Você pediu algo à IA e recebeu uma resposta genérica?</h2>
       <p class="reveal">O problema quase nunca é a ferramenta. <strong>É o jeito de pedir.</strong> Uma ordem de três palavras faz a IA adivinhar o resto, e ela adivinha a resposta mais comum. O Atalho da IA ensina a pedir do jeito certo, sem jargão e sem precisar entender de tecnologia.</p>
+    </div>
+  </section>
+
+  <section class="demo" aria-labelledby="demo-titulo">
+    <div class="wrap">
+      <div>
+        <h2 id="demo-titulo" class="reveal">Veja o método em 21 segundos</h2>
+        <p class="reveal">De um pedido vago a uma mensagem de cobrança pronta para enviar. O exemplo é ilustrativo.</p>
+      </div>
+      <video controls playsinline preload="none" poster="video/demo-poster.webp" width="720" height="1280" aria-label="Vídeo de demonstração do método P.C.T.R.F.">
+        <source src="video/demo.mp4" type="video/mp4">
+        <track kind="captions" src="video/demo.vtt" srclang="pt-BR" label="Português">
+      </video>
     </div>
   </section>
 
