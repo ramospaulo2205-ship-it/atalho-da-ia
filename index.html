@@ -210,6 +210,7 @@ section{padding:80px 0}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq summary:focus-visible{outline:2px solid var(--laranja-texto);outline-offset:4px;border-radius:4px}
 .faq details p{padding:0 0 20px;max-width:64ch}
+.faq details a,.guarantee a{color:var(--laranja-texto);overflow-wrap:anywhere}
 
 /* chamadas no meio da página */
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:40px;padding:22px 24px;border-radius:var(--radius);background:var(--pagina);border:1px solid var(--linha)}
@@ -291,7 +292,7 @@ footer p+p{margin-top:8px}
       <div class="buy" id="topo-compra">
         <a class="btn" href="https://pay.cakto.com.br/qgr2vdz">Quero o meu guia
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <p class="price">R$ 19,90<small>pagamento único · e-book em PDF, 36 páginas</small></p>
+        <p class="price">R$ 19,90<small>pagamento único · e-book em PDF, 36 páginas</small><small>+ R$ 0,99 de taxa de serviço no checkout</small></p>
       </div>
       <ul class="trust">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Garantia de 7 dias</li>
@@ -464,15 +465,17 @@ footer p+p{margin-top:8px}
       <h2 class="reveal">Perguntas frequentes</h2>
       <div class="faq">
         <details><summary>Como recebo o guia?</summary><p>Depois da confirmação do pagamento, você recebe o e-book em PDF pela Cakto, a plataforma onde a compra é feita.</p></details>
+        <details><summary>Qual é o valor final?</summary><p>O guia custa R$ 19,90, e o checkout da Cakto soma R$ 0,99 de taxa de serviço. No Pix, o total é R$ 20,89. No cartão parcelado há acréscimo, e o valor de cada parcela aparece antes de você pagar.</p></details>
         <details><summary>Preciso pagar alguma IA?</summary><p>Não. Os prompts funcionam nas versões gratuitas do ChatGPT, do Claude e do Gemini.</p></details>
         <details><summary>Serve para qualquer área?</summary><p>Os prompts cobrem cinco áreas: produtividade, redação profissional, conteúdo e redes sociais, vendas e atendimento, e estudos. Em todos, você troca os [colchetes] pela sua situação.</p></details>
         <details><summary>Como acesso a planilha bônus?</summary><p>O guia traz o link. Ao abrir, o Google pede para fazer uma cópia, que fica na sua conta e é só sua. Precisa de uma conta Google.</p></details>
         <details><summary>A IA sempre acerta?</summary><p>Não. As respostas podem variar entre ferramentas e podem conter erros. O guia ensina a conferir números, datas e fatos importantes antes de usar uma resposta.</p></details>
-        <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. O pedido de reembolso é feito pela Cakto, dentro desse prazo.</p></details>
+        <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias corridos, a partir da compra, para pedir o reembolso. Acesse <a href="https://reembolso.cakto.com.br/" target="_blank" rel="noopener">reembolso.cakto.com.br</a>, informe o e-mail ou telefone usado na compra, digite o código que a Cakto envia e clique em “Solicitar reembolso”. A Cakto processa o pedido em até 24 horas e devolve o valor integral pelo mesmo meio de pagamento.</p></details>
+        <details><summary>Preciso de ajuda. Com quem eu falo?</summary><p>Escreva para <a href="mailto:rendaextra2205@gmail.com">rendaextra2205@gmail.com</a>. Se a dúvida for sobre uma compra já feita, envie do mesmo e-mail usado no pagamento.</p></details>
       </div>
       <div class="guarantee reveal">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
-        <div><h3>Garantia de 7 dias</h3><p>Leia, aplique os primeiros prompts e decida com calma. Se o guia não servir para você, peça o reembolso pela Cakto dentro de 7 dias.</p></div>
+        <div><h3>Garantia de 7 dias</h3><p>Leia, aplique os primeiros prompts e decida com calma. Se o guia não servir para você, peça o reembolso em <a href="https://reembolso.cakto.com.br/" target="_blank" rel="noopener">reembolso.cakto.com.br</a> dentro de 7 dias.</p></div>
       </div>
     </div>
   </section>
@@ -485,7 +488,7 @@ footer p+p{margin-top:8px}
       <div class="buy" id="final-compra" style="margin-top:28px">
         <a class="btn" href="https://pay.cakto.com.br/qgr2vdz">Quero o meu guia
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <p class="price">R$ 19,90<small>pagamento único</small></p>
+        <p class="price">R$ 19,90<small>pagamento único</small><small>+ R$ 0,99 de taxa de serviço no checkout</small></p>
       </div>
       <ul class="trust">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Garantia de 7 dias</li>
@@ -499,6 +502,7 @@ footer p+p{margin-top:8px}
 <footer>
   <div class="wrap">
     <p>O Atalho da IA — Guia Prático de Prompts para Iniciantes. Pagamento processado pela Cakto.</p>
+    <p>Suporte: <a href="mailto:rendaextra2205@gmail.com">rendaextra2205@gmail.com</a></p>
     <p>ChatGPT, Claude e Gemini são marcas de seus respectivos donos. Este guia não tem vínculo com essas empresas.</p>
   </div>
 </footer>
